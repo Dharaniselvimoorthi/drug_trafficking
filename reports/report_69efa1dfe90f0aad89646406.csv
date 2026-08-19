@@ -1,0 +1,22 @@
+username,risk_score,suspicious_count,total_messages,keywords
+user11,90,1,1,"['delivery', 'available', 'dm', 'secret']"
+user5,87,1,1,"['cheap', 'contact', 'pills', 'available']"
+user13,87,1,1,"['stuff', 'available']"
+user22,86,1,1,"['delivery', 'discreet', 'pack']"
+user1,85,1,1,"['weed', 'dm', 'available']"
+user7,85,1,1,"['bulk', 'supply', 'available']"
+user26,85,1,1,['delivery']
+user34,85,1,1,"['dm', 'available']"
+user36,85,1,1,"['stuff', 'available']"
+user38,84,1,1,"['delivery', 'pack']"
+user16,83,1,1,"['heroin', 'sale', 'available']"
+user18,83,1,1,"['dm', 'mdma', 'pills']"
+user40,83,1,1,"['contact', 'deal']"
+user9,81,1,1,['plug']
+user15,81,1,1,"['contact', 'deal']"
+user30,81,1,1,"['contact', 'deal', 'secret']"
+user3,80,1,1,"['cocaine', 'selling']"
+user28,80,1,1,['supply']
+user32,80,1,1,"['cheap', 'bulk']"
+user20,79,1,1,"['buy', 'product']"
+user24,75,1,1,"['buy', 'xanax']"

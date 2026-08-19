@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Drug Trafficking Detection System</title>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Drug Trafficking Detection System</h1>
+    <p class="subtitle">Upload a CSV file of social media messages for analysis</p>
+
+    <div class="upload-card">
+      <h2>Upload Dataset</h2>
+      <p>CSV must have columns: <code>username</code> and <code>message</code></p>
+
+      <div class="drop-zone" id="dropZone">
+        <span>Drag & drop your CSV here or click to browse</span>
+        <input type="file" id="fileInput" accept=".csv" hidden/>
+      </div>
+
+      <div id="fileInfo" class="file-info hidden"></div>
+
+      <button id="analyseBtn" class="btn" disabled>Analyse Messages</button>
+    </div>
+
+    <div id="loadingBox" class="loading-box hidden">
+      <div class="spinner"></div>
+      <p>Analysing messages... please wait</p>
+    </div>
+
+    <div id="errorBox" class="error-box hidden"></div>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>

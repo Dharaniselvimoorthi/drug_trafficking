@@ -1,0 +1,9 @@
+flask
+pandas
+numpy
+nltk
+scikit-learn
+pymongo
+python-dotenv
+reportlab
+gunicorn
